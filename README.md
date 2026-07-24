@@ -6,7 +6,7 @@ BlueRose Packaging manufactures high-performance VCI stretch films that combine 
 
 ---
 
-# More Than a Stretch Film—A Protective Packaging Solution
+# More Than a Stretch Film A Protective Packaging Solution
 
 VCI (Vapor Corrosion Inhibitor) stretch film is designed to release protective molecules that form an invisible barrier around metal surfaces. This protective layer helps reduce the effects of moisture and environmental exposure while the stretch film firmly secures products on the pallet.
 
